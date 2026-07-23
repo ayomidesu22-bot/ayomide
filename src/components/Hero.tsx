@@ -205,7 +205,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork }) => {
             </motion.div>
           </div>
 
-          {/* Right Column: Alex Vance Portrait Picture beside Headline */}
+          {/* Right Column: Ayomide Portrait Picture beside Headline */}
           <motion.div
             initial={{ opacity: 0, scale: 0.9, y: 30 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}

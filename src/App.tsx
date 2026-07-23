@@ -14,6 +14,7 @@ import { Statistics } from './components/Statistics';
 import { FAQ } from './components/FAQ';
 import { ContactSection } from './components/ContactSection';
 import { RedesignAuditModal } from './components/RedesignAuditModal';
+import { WhatsAppChatbot } from './components/WhatsAppChatbot';
 import { Footer } from './components/Footer';
 import { Service } from './types';
 import { ArrowRight, ChevronRight, Sparkles, Layers } from 'lucide-react';
@@ -127,7 +128,7 @@ export default function App() {
                             onClick={() => handleNavigate('home')}
                             className="hover:text-white transition-colors"
                           >
-                            ALEX VANCE
+                            AYOMIDE
                           </button>
                           <ChevronRight className="w-3 h-3 text-neutral-600" />
                           <span className="text-blue-400 uppercase tracking-widest font-bold">
@@ -258,6 +259,9 @@ export default function App() {
             onClose={() => setAuditModalOpen(false)}
             onSelectBudgetAndGoal={handleSelectBudgetFromAudit}
           />
+
+          {/* Floating WhatsApp Chatbot */}
+          <WhatsAppChatbot phoneNumber="2348106039398" />
         </>
       )}
     </div>
