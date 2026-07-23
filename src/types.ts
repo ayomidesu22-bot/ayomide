@@ -41,6 +41,7 @@ export interface Service {
   deliverables: string[];
   tools: string[];
   idealFor: string;
+  startingPrice?: string;
 }
 
 export interface ProcessStep {

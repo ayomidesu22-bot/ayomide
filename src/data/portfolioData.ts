@@ -303,7 +303,8 @@ export const SERVICES: Service[] = [
     iconName: 'Layout',
     deliverables: ['User Journey Mapping', 'Hi-Fi Figma Design', 'Interactive Prototypes', 'User Testing', 'Component Libraries'],
     tools: ['Figma', 'Protopie', 'UserTesting', 'Miro'],
-    idealFor: 'SaaS products, web applications, and digital platforms looking for world-class user experiences.'
+    idealFor: 'SaaS products, web applications, and digital platforms looking for world-class user experiences.',
+    startingPrice: '$250'
   },
   {
     id: 'website-design',
@@ -313,7 +314,8 @@ export const SERVICES: Service[] = [
     iconName: 'Globe',
     deliverables: ['Custom Layouts', 'Responsive Mobile Design', 'Motion Guidelines', 'SEO Architecture', 'Asset Optimization'],
     tools: ['Figma', 'Webflow', 'React', 'GSAP', 'Tailwind'],
-    idealFor: 'Forward-thinking brands, tech startups, and agency clients seeking an award-winning web presence.'
+    idealFor: 'Forward-thinking brands, tech startups, and agency clients seeking an award-winning web presence.',
+    startingPrice: '$350'
   },
   {
     id: 'website-redesign',
@@ -323,7 +325,8 @@ export const SERVICES: Service[] = [
     iconName: 'RefreshCw',
     deliverables: ['UX Audit Report', 'Heuristic Evaluation', 'A/B Conversion Architecture', 'Complete Visual Overhaul', 'Migration Support'],
     tools: ['Figma', 'Hotjar', 'Google Analytics', 'Lighthouse'],
-    idealFor: 'Established businesses with underperforming sites that need higher conversion rates and modern aesthetics.'
+    idealFor: 'Established businesses with underperforming sites that need higher conversion rates and modern aesthetics.',
+    startingPrice: '$450'
   },
   {
     id: 'landing-pages',
@@ -333,7 +336,8 @@ export const SERVICES: Service[] = [
     iconName: 'Zap',
     deliverables: ['Hero Section Design', 'Value Prop Architecture', 'Social Proof Cards', 'CTA Funnels', 'Performance Audits'],
     tools: ['Figma', 'Framer', 'Unbounce', 'Tailwind CSS'],
-    idealFor: 'Product launches, marketing campaigns, and paid traffic funnels requiring maximum conversion performance.'
+    idealFor: 'Product launches, marketing campaigns, and paid traffic funnels requiring maximum conversion performance.',
+    startingPrice: '$250'
   },
   {
     id: 'mobile-app-design',
@@ -343,7 +347,8 @@ export const SERVICES: Service[] = [
     iconName: 'Smartphone',
     deliverables: ['iOS / Android Screens', 'Touch Gesture Maps', 'App Store Assets', 'Micro-Animations', 'Developer Specs'],
     tools: ['Figma', 'Protopie', 'Lottie', 'Xcode Canvas'],
-    idealFor: 'Startups and enterprises developing consumer or B2B mobile applications.'
+    idealFor: 'Startups and enterprises developing consumer or B2B mobile applications.',
+    startingPrice: '$550'
   },
   {
     id: 'saas-design',
@@ -353,7 +358,8 @@ export const SERVICES: Service[] = [
     iconName: 'Cpu',
     deliverables: ['Dashboard Systems', 'Data Visualization Views', 'Onboarding Flows', 'Settings & Billing Layouts', 'Figma Libraries'],
     tools: ['Figma', 'D3.js', 'Recharts', 'Storybook'],
-    idealFor: 'B2B software companies needing clean interfaces for high-density information.'
+    idealFor: 'B2B software companies needing clean interfaces for high-density information.',
+    startingPrice: '$750'
   },
   {
     id: 'design-systems',
@@ -363,7 +369,8 @@ export const SERVICES: Service[] = [
     iconName: 'Layers',
     deliverables: ['Figma Component Library', 'Design Tokens', 'Storybook Specs', 'Usage Guidelines', 'Governance Frameworks'],
     tools: ['Figma Tokens', 'Storybook', 'Tailwind', 'Style Dictionary'],
-    idealFor: 'Growing product teams seeking unified branding and rapid cross-functional shipping.'
+    idealFor: 'Growing product teams seeking unified branding and rapid cross-functional shipping.',
+    startingPrice: '$1,250'
   },
   {
     id: 'wireframing-prototyping',
@@ -373,7 +380,8 @@ export const SERVICES: Service[] = [
     iconName: 'Compass',
     deliverables: ['Lo-Fi Wireframe Maps', 'Clickable Figma Prototypes', 'Usability Test Scripts', 'Friction Point Reports'],
     tools: ['Figma', 'Balsamiq', 'Protopie', 'Maze'],
-    idealFor: 'Early-stage ideas and product updates needing fast validation before full design investment.'
+    idealFor: 'Early-stage ideas and product updates needing fast validation before full design investment.',
+    startingPrice: '$250'
   },
   {
     id: 'ux-research',
@@ -383,7 +391,8 @@ export const SERVICES: Service[] = [
     iconName: 'Search',
     deliverables: ['User Personas', 'Competitor Analysis', 'Usability Reports', 'Information Architecture Maps', 'Strategic Roadmap'],
     tools: ['Maze', 'Hotjar', 'Miro', 'Dovetail', 'Otter.ai'],
-    idealFor: 'Teams looking to solve retention issues, enter new markets, or base product decisions on real user data.'
+    idealFor: 'Teams looking to solve retention issues, enter new markets, or base product decisions on real user data.',
+    startingPrice: '$300'
   }
 ];
 
@@ -545,7 +554,7 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     id: 'faq-2',
     question: 'How do you price your UI/UX and web redesign projects?',
-    answer: 'I offer both project-based fixed pricing and monthly retainer options for product teams. Projects typically range from $4,000 for high-converting landing pages to $12,000 - $25,000+ for complex multi-page SaaS platforms or design system architectures. Every quote is transparent with zero hidden fees.',
+    answer: 'I offer both project-based fixed pricing and monthly retainer options for product teams. Projects start from $250 for high-converting landing pages up to $1,250 for complex multi-page SaaS platforms or design system architectures. Every quote is transparent with zero hidden fees.',
     category: 'Pricing'
   },
   {

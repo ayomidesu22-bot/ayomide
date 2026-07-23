@@ -17,7 +17,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
     email: '',
     company: '',
     projectType: preselectedProjectType || 'Website Redesign',
-    budget: preselectedBudget || '$250 - $350',
+    budget: preselectedBudget || '$250 - $450',
     message: '',
   });
 
@@ -35,7 +35,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
     'UX Research',
   ];
 
-  const budgetRanges = ['$250 - $350', '$350 - $500', '$500 - $1,000', '$1,000+'];
+  const budgetRanges = ['$250 - $450', '$450 - $750', '$750 - $1,000', '$1,000 - $1,250'];
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -234,7 +234,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
                       email: '',
                       company: '',
                       projectType: 'Website Redesign',
-                      budget: '$250 - $350',
+                      budget: '$250 - $450',
                       message: '',
                     });
                   }}

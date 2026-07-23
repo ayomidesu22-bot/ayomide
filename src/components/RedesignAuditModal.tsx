@@ -42,6 +42,21 @@ export const RedesignAuditModal: React.FC<RedesignAuditModalProps> = ({
     setIsAuditing(true);
     setAuditResult(null);
 
+    const getBudgetRange = (count: string) => {
+      switch (count) {
+        case '1 Landing Page':
+          return '$250 - $450';
+        case '5-10 Pages':
+          return '$450 - $750';
+        case '11-25 Pages':
+          return '$750 - $1,000';
+        case 'Enterprise SaaS':
+          return '$1,000 - $1,250';
+        default:
+          return '$250 - $450';
+      }
+    };
+
     setTimeout(() => {
       setIsAuditing(false);
       setAuditResult({
@@ -50,7 +65,7 @@ export const RedesignAuditModal: React.FC<RedesignAuditModalProps> = ({
         dropoffRisk: 'High (Mobile Friction)',
         recommendedServices: ['Website Redesign', 'Mobile UX Optimization', 'Conversion Copy Architecture'],
         estimatedTimeline: '3 to 4 Weeks',
-        suggestedBudgetRange: '$250 - $350+',
+        suggestedBudgetRange: getBudgetRange(pagesCount),
         actionItems: [
           'Replace heavy non-responsive images with lazy-loaded WebP formats.',
           'Simplify hero CTA path from 3 steps down to a single 1-tap booking flow.',
