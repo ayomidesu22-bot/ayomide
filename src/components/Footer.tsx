@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowUp } from 'lucide-react';
 import { PageId } from './Navbar';
+import { PLATFORM_LINKS } from './PlatformIcons';
 
 interface FooterProps {
   onNavigate?: (page: PageId) => void;
@@ -37,9 +38,30 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 AYOMIDE
               </span>
             </button>
-            <p className="text-xs text-neutral-400 max-w-sm">
+            <p className="text-xs text-neutral-400 max-w-sm mb-4">
               Award-winning UI/UX Designer & Web Redesign Specialist crafting high-converting luxury digital products.
             </p>
+
+            {/* Freelance Platform Badge Links */}
+            <div className="flex items-center gap-2 flex-wrap justify-center md:justify-start">
+              <span className="text-[11px] font-mono uppercase text-neutral-500 mr-1">Hire Me On:</span>
+              {PLATFORM_LINKS.map((p) => {
+                const Icon = p.icon;
+                return (
+                  <a
+                    key={p.name}
+                    href={p.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cursor="hover"
+                    className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 ${p.hoverBorderClass} hover:bg-white/10 transition-all text-xs font-semibold text-neutral-300 hover:text-white`}
+                  >
+                    <Icon className={`w-3.5 h-3.5 ${p.colorClass}`} />
+                    <span>{p.name}</span>
+                  </a>
+                );
+              })}
+            </div>
           </div>
 
           {/* Quick Nav Links */}

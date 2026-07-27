@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { Mail, Send, Linkedin, Github, Dribbble, Sparkles, CheckCircle, Clock, MapPin, Calendar } from 'lucide-react';
+import { Mail, Send, Sparkles, CheckCircle, Clock, MapPin, Calendar, ExternalLink } from 'lucide-react';
 import confetti from 'canvas-confetti';
+import { PLATFORM_LINKS } from './PlatformIcons';
 
 interface ContactSectionProps {
   preselectedBudget?: string;
@@ -157,55 +158,40 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
               </div>
             </div>
 
-            {/* Social Channels Card */}
+            {/* Hire & Connect Across Freelance Platforms */}
             <div className="glass-card p-8 rounded-3xl border border-white/10">
-              <h4 className="font-display text-sm font-bold text-neutral-400 uppercase tracking-widest mb-4">
-                Connect Across Platforms
-              </h4>
+              <div className="flex items-center justify-between mb-4">
+                <h4 className="font-display text-sm font-bold text-neutral-300 uppercase tracking-widest">
+                  Hire Me On
+                </h4>
+                <span className="text-[10px] font-mono uppercase text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 rounded-full">
+                  Verified Profiles
+                </span>
+              </div>
               <div className="grid grid-cols-2 gap-3">
-                <a
-                  href="https://linkedin.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-cursor="hover"
-                  className="flex items-center gap-2.5 p-3 rounded-xl bg-white/5 border border-white/10 hover:border-cyan-400 text-xs font-semibold text-neutral-300 hover:text-white transition-colors"
-                >
-                  <Linkedin className="w-4 h-4 text-cyan-400" />
-                  <span>LinkedIn</span>
-                </a>
-
-                <a
-                  href="https://dribbble.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-cursor="hover"
-                  className="flex items-center gap-2.5 p-3 rounded-xl bg-white/5 border border-white/10 hover:border-pink-400 text-xs font-semibold text-neutral-300 hover:text-white transition-colors"
-                >
-                  <Dribbble className="w-4 h-4 text-pink-400" />
-                  <span>Dribbble</span>
-                </a>
-
-                <a
-                  href="https://behance.net"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-cursor="hover"
-                  className="flex items-center gap-2.5 p-3 rounded-xl bg-white/5 border border-white/10 hover:border-indigo-400 text-xs font-semibold text-neutral-300 hover:text-white transition-colors"
-                >
-                  <Sparkles className="w-4 h-4 text-indigo-400" />
-                  <span>Behance</span>
-                </a>
-
-                <a
-                  href="https://github.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-cursor="hover"
-                  className="flex items-center gap-2.5 p-3 rounded-xl bg-white/5 border border-white/10 hover:border-purple-400 text-xs font-semibold text-neutral-300 hover:text-white transition-colors"
-                >
-                  <Github className="w-4 h-4 text-purple-400" />
-                  <span>GitHub</span>
-                </a>
+                {PLATFORM_LINKS.map((platform) => {
+                  const Icon = platform.icon;
+                  return (
+                    <a
+                      key={platform.name}
+                      href={platform.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-cursor="hover"
+                      className={`flex items-center justify-between p-3.5 rounded-xl bg-white/5 border border-white/10 ${platform.hoverBorderClass} hover:bg-white/10 transition-all group`}
+                    >
+                      <div className="flex items-center gap-2.5">
+                        <div className={`p-1.5 rounded-lg ${platform.bgClass} ${platform.colorClass}`}>
+                          <Icon className="w-4 h-4" />
+                        </div>
+                        <span className="text-xs font-bold text-neutral-200 group-hover:text-white transition-colors">
+                          {platform.name}
+                        </span>
+                      </div>
+                      <ExternalLink className="w-3.5 h-3.5 text-neutral-500 group-hover:text-white transition-colors" />
+                    </a>
+                  );
+                })}
               </div>
             </div>
           </motion.div>

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'motion/react';
 import { ArrowDown, Sparkles, Trophy, TrendingUp, Zap, ChevronRight, ShieldCheck, CheckCircle2, Star } from 'lucide-react';
+import { PLATFORM_LINKS } from './PlatformIcons';
 
 const heroImg = 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783688660/ChatGPT_Image_May_11_2026_04_39_09_PM_g5p17y.png';
 
@@ -202,6 +203,36 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork }) => {
               >
                 <span>Let's Work Together</span>
               </a>
+            </motion.div>
+
+            {/* Quick Freelance Platforms Badges */}
+            <motion.div
+              initial={{ opacity: 0, y: 15 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              className="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-2.5"
+            >
+              <span className="text-xs font-mono uppercase text-neutral-400 font-semibold mr-1">
+                Direct Profiles:
+              </span>
+              {PLATFORM_LINKS.map((platform) => {
+                const Icon = platform.icon;
+                return (
+                  <a
+                    key={platform.name}
+                    href={platform.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cursor="hover"
+                    className={`inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 ${platform.hoverBorderClass} hover:bg-white/10 transition-all group`}
+                  >
+                    <Icon className={`w-3.5 h-3.5 ${platform.colorClass}`} />
+                    <span className="text-xs font-bold text-neutral-200 group-hover:text-white transition-colors">
+                      {platform.name}
+                    </span>
+                  </a>
+                );
+              })}
             </motion.div>
           </div>
 
