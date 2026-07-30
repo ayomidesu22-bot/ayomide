@@ -1,13 +1,15 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { MessageCircle, X, Send, Sparkles, CheckCheck, PhoneCall, Bot, ArrowRight, Circle } from 'lucide-react';
+import { MessageCircle, X, Send, Sparkles, CheckCheck, PhoneCall, Bot, ArrowRight, Circle, Calendar } from 'lucide-react';
 
 interface WhatsAppChatbotProps {
   phoneNumber?: string;
+  onOpenCalendly?: () => void;
 }
 
 export const WhatsAppChatbot: React.FC<WhatsAppChatbotProps> = ({
   phoneNumber = '2348106039398',
+  onOpenCalendly,
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [hasUnread, setHasUnread] = useState(true);
@@ -200,19 +202,43 @@ export const WhatsAppChatbot: React.FC<WhatsAppChatbotProps> = ({
                 </button>
               </form>
 
-              {/* Directly Open WhatsApp Link Button */}
-              <a
-                href={`https://wa.me/${phoneNumber}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full py-2 px-3 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/30 text-emerald-300 hover:text-emerald-200 text-[11px] font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-all"
-              >
-                {/* Official WhatsApp SVG Icon */}
-                <svg className="w-4 h-4 fill-current text-emerald-400" viewBox="0 0 24 24">
-                  <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.228-1.111z" />
-                </svg>
-                <span>Direct WhatsApp Chat</span>
-              </a>
+              {/* Direct Quick Action Buttons */}
+              <div className="grid grid-cols-2 gap-2 pt-1">
+                {onOpenCalendly ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onOpenCalendly();
+                    }}
+                    className="py-2 px-2.5 rounded-xl bg-cyan-600/20 hover:bg-cyan-600/30 border border-cyan-500/30 text-cyan-300 hover:text-cyan-200 text-[10px] font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all cursor-pointer"
+                  >
+                    <Calendar className="w-3.5 h-3.5 text-cyan-400" />
+                    <span>Book Call</span>
+                  </button>
+                ) : (
+                  <a
+                    href="https://calendly.com/ayomidesunday"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="py-2 px-2.5 rounded-xl bg-cyan-600/20 hover:bg-cyan-600/30 border border-cyan-500/30 text-cyan-300 hover:text-cyan-200 text-[10px] font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all"
+                  >
+                    <Calendar className="w-3.5 h-3.5 text-cyan-400" />
+                    <span>Book Call</span>
+                  </a>
+                )}
+
+                <a
+                  href={`https://wa.me/${phoneNumber}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="py-2 px-2.5 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-500/30 text-emerald-300 hover:text-emerald-200 text-[10px] font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-all"
+                >
+                  <svg className="w-3.5 h-3.5 fill-current text-emerald-400" viewBox="0 0 24 24">
+                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-1.157 4.228 4.228-1.111z" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
+              </div>
             </div>
           </motion.div>
         )}

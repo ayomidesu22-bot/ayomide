@@ -7,11 +7,13 @@ import { PLATFORM_LINKS } from './PlatformIcons';
 interface ContactSectionProps {
   preselectedBudget?: string;
   preselectedProjectType?: string;
+  onOpenCalendly?: () => void;
 }
 
 export const ContactSection: React.FC<ContactSectionProps> = ({
   preselectedBudget,
   preselectedProjectType,
+  onOpenCalendly,
 }) => {
   const [formData, setFormData] = useState({
     name: '',
@@ -99,8 +101,64 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             className="lg:col-span-5 flex flex-col gap-6"
           >
             {/* Direct Channels Card */}
-            <div className="glass-card p-8 rounded-3xl border border-white/10 space-y-6">
+            <div className="glass-card p-8 rounded-3xl border border-white/10 space-y-5">
               <h3 className="font-display text-xl font-bold text-white mb-2">Direct Contact</h3>
+
+              {/* Calendly Booking Card */}
+              {onOpenCalendly ? (
+                <button
+                  type="button"
+                  onClick={onOpenCalendly}
+                  data-cursor="hover"
+                  className="w-full text-left flex items-center gap-4 p-4 rounded-2xl bg-gradient-to-r from-blue-600/30 via-indigo-600/20 to-purple-600/30 border border-blue-400/50 hover:border-blue-400 hover:bg-blue-600/40 transition-all shadow-lg shadow-blue-500/20 group cursor-pointer"
+                >
+                  <div className="w-12 h-12 rounded-xl bg-blue-500/30 border border-blue-400/60 flex items-center justify-center text-blue-300 group-hover:scale-110 transition-transform shrink-0">
+                    <Calendar className="w-6 h-6" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <div className="text-[10px] uppercase tracking-widest text-blue-300 font-mono flex items-center justify-between">
+                      <span className="flex items-center gap-1.5">
+                        <span>Schedule Video Call</span>
+                        <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse inline-block" />
+                      </span>
+                      <Sparkles className="w-3.5 h-3.5 text-blue-400 group-hover:rotate-12 transition-transform" />
+                    </div>
+                    <div className="font-display font-bold text-white text-base group-hover:text-cyan-300 truncate">
+                      Book a Call on Calendly
+                    </div>
+                    <div className="text-xs text-neutral-300 mt-0.5">
+                      15-Min Strategy Session (In-App Scheduler)
+                    </div>
+                  </div>
+                </button>
+              ) : (
+                <a
+                  href="https://calendly.com/ayomidesunday"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cursor="hover"
+                  className="flex items-center gap-4 p-4 rounded-2xl bg-gradient-to-r from-blue-600/30 via-indigo-600/20 to-purple-600/30 border border-blue-400/50 hover:border-blue-400 hover:bg-blue-600/40 transition-all shadow-lg shadow-blue-500/20 group"
+                >
+                  <div className="w-12 h-12 rounded-xl bg-blue-500/30 border border-blue-400/60 flex items-center justify-center text-blue-300 group-hover:scale-110 transition-transform shrink-0">
+                    <Calendar className="w-6 h-6" />
+                  </div>
+                  <div className="flex-1 min-w-0">
+                    <div className="text-[10px] uppercase tracking-widest text-blue-300 font-mono flex items-center justify-between">
+                      <span className="flex items-center gap-1.5">
+                        <span>Schedule Video Call</span>
+                        <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse inline-block" />
+                      </span>
+                      <ExternalLink className="w-3.5 h-3.5 text-blue-400 group-hover:translate-x-0.5 transition-transform" />
+                    </div>
+                    <div className="font-display font-bold text-white text-base group-hover:text-cyan-300 truncate">
+                      Book a Call on Calendly
+                    </div>
+                    <div className="text-xs text-neutral-300 mt-0.5">
+                      15-Min Strategy Session
+                    </div>
+                  </div>
+                </a>
+              )}
 
               <a
                 href="mailto:ayomidesunday405@gmail.com"

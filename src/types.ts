@@ -2,7 +2,7 @@ export interface Project {
   id: string;
   title: string;
   client: string;
-  category: 'UI/UX Design' | 'Website Redesign' | 'Website Design' | 'Design System';
+  category: 'UI/UX Design' | 'Website Redesign' | 'Website Design' | 'Design System' | 'Landing Page';
   year: string;
   shortDescription: string;
   thumbnail: string;

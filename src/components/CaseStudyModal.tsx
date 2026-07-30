@@ -52,7 +52,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ project, onClose
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
               <div className="absolute bottom-6 left-6 right-6 flex flex-wrap items-center justify-between gap-4">
                 <div className="text-xs font-mono text-neutral-300">
-                  Client: <strong className="text-white font-sans">{project.client}</strong> ({project.year})
+                  Client: <strong className="text-white font-sans">{project.client}</strong>
                 </div>
                 {project.liveUrl && (
                   <a

@@ -1,15 +1,16 @@
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'motion/react';
-import { ArrowDown, Sparkles, Trophy, TrendingUp, Zap, ChevronRight, ShieldCheck, CheckCircle2, Star } from 'lucide-react';
+import { ArrowDown, Sparkles, Trophy, TrendingUp, Zap, ChevronRight, ShieldCheck, CheckCircle2, Star, Calendar } from 'lucide-react';
 import { PLATFORM_LINKS } from './PlatformIcons';
 
 const heroImg = 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783688660/ChatGPT_Image_May_11_2026_04_39_09_PM_g5p17y.png';
 
 interface HeroProps {
   onExploreWork: () => void;
+  onOpenCalendly?: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ onExploreWork }) => {
+export const Hero: React.FC<HeroProps> = ({ onExploreWork, onOpenCalendly }) => {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
 
   // Particle background animation logic
@@ -181,25 +182,47 @@ export const Hero: React.FC<HeroProps> = ({ onExploreWork }) => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.3 }}
-              className="flex flex-col sm:flex-row items-center gap-4 sm:gap-5 w-full sm:w-auto"
+              className="flex flex-col sm:flex-row items-center gap-3 sm:gap-4 w-full sm:w-auto flex-wrap"
             >
-              {/* Primary CTA: View My Work */}
+              {/* Primary CTA: Book a Call */}
+              {onOpenCalendly ? (
+                <button
+                  onClick={onOpenCalendly}
+                  data-cursor="hover"
+                  className="w-full sm:w-auto px-7 py-4 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-white font-bold text-sm tracking-wider uppercase shadow-2xl shadow-emerald-500/30 hover:shadow-teal-500/50 hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2.5 border border-emerald-300/40 group cursor-pointer"
+                >
+                  <Calendar className="w-5 h-5 text-emerald-100 group-hover:scale-110 transition-transform" />
+                  <span>Book a Call</span>
+                </button>
+              ) : (
+                <a
+                  href="https://calendly.com/ayomidesunday"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cursor="hover"
+                  className="w-full sm:w-auto px-7 py-4 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-white font-bold text-sm tracking-wider uppercase shadow-2xl shadow-emerald-500/30 hover:shadow-teal-500/50 hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2.5 border border-emerald-300/40 group"
+                >
+                  <Calendar className="w-5 h-5 text-emerald-100 group-hover:scale-110 transition-transform" />
+                  <span>Book a Call</span>
+                </a>
+              )}
+
+              {/* Secondary CTA: View My Work */}
               <a
                 href="#projects"
                 onClick={onExploreWork}
                 data-cursor="hover"
-                className="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-cyan-500 via-indigo-600 to-purple-600 text-white font-bold text-sm tracking-wider uppercase shadow-2xl shadow-indigo-500/30 hover:shadow-cyan-500/50 hover:scale-105 transition-all duration-300 flex items-center justify-center gap-3 border border-cyan-300/40"
+                className="w-full sm:w-auto px-7 py-4 rounded-xl bg-gradient-to-r from-cyan-500 via-indigo-600 to-purple-600 text-white font-bold text-sm tracking-wider uppercase shadow-2xl shadow-indigo-500/30 hover:shadow-cyan-500/50 hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2 border border-cyan-300/40"
               >
-                <Sparkles className="w-5 h-5 text-cyan-200" />
+                <Sparkles className="w-4 h-4 text-cyan-200" />
                 <span>View My Work</span>
-                <ChevronRight className="w-4 h-4" />
               </a>
 
-              {/* Secondary CTA: Let's Work Together */}
+              {/* Tertiary CTA: Let's Work Together */}
               <a
                 href="#contact"
                 data-cursor="hover"
-                className="w-full sm:w-auto px-8 py-4 rounded-xl glass-card border border-white/20 text-white font-semibold text-sm tracking-wider uppercase hover:border-cyan-400 hover:bg-white/10 hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2"
+                className="w-full sm:w-auto px-7 py-4 rounded-xl glass-card border border-white/20 text-white font-semibold text-sm tracking-wider uppercase hover:border-cyan-400 hover:bg-white/10 hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2"
               >
                 <span>Let's Work Together</span>
               </a>

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Sparkles, Menu, X } from 'lucide-react';
+import { Sparkles, Menu, X, Calendar } from 'lucide-react';
 
 export type PageId = 'home' | 'about' | 'services' | 'projects' | 'process' | 'testimonials' | 'contact';
 
@@ -8,12 +8,14 @@ interface NavbarProps {
   activePage: PageId;
   onNavigate: (page: PageId) => void;
   onOpenAuditModal: () => void;
+  onOpenCalendly?: () => void;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
   activePage,
   onNavigate,
   onOpenAuditModal,
+  onOpenCalendly,
 }) => {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -109,16 +111,29 @@ export const Navbar: React.FC<NavbarProps> = ({
           </nav>
 
           {/* Right Controls */}
-          <div className="hidden sm:flex items-center gap-2">
-            {/* Main Primary CTA: Free UX Audit Modal Trigger */}
-            <button
-              onClick={onOpenAuditModal}
-              data-cursor="hover"
-              className="px-5 py-2.5 rounded-xl bg-white text-black font-bold text-xs uppercase tracking-widest hover:bg-white/90 shadow-xl shadow-white/10 hover:scale-105 transition-all flex items-center gap-2 border border-white/20"
-            >
-              <Sparkles className="w-4 h-4 text-blue-600 fill-blue-600/20" />
-              <span>Free UX Audit</span>
-            </button>
+          <div className="hidden sm:flex items-center gap-2.5">
+            {/* Book a Call Calendly CTA */}
+            {onOpenCalendly ? (
+              <button
+                onClick={onOpenCalendly}
+                data-cursor="hover"
+                className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-white font-bold text-xs uppercase tracking-widest shadow-lg shadow-emerald-500/20 hover:scale-105 transition-all flex items-center gap-2 border border-emerald-300/30"
+              >
+                <Calendar className="w-4 h-4" />
+                <span>Book a Call</span>
+              </button>
+            ) : (
+              <a
+                href="https://calendly.com/ayomidesunday"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="hover"
+                className="px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-white font-bold text-xs uppercase tracking-widest shadow-lg shadow-emerald-500/20 hover:scale-105 transition-all flex items-center gap-2 border border-emerald-300/30"
+              >
+                <Calendar className="w-4 h-4" />
+                <span>Book a Call</span>
+              </a>
+            )}
           </div>
 
           {/* Mobile Menu Button */}
@@ -166,16 +181,29 @@ export const Navbar: React.FC<NavbarProps> = ({
               </div>
 
               <div className="pt-4 flex flex-col gap-2.5 border-t border-white/10 mt-2">
-                <button
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    onOpenAuditModal();
-                  }}
-                  className="w-full py-3.5 rounded-xl bg-white text-black font-bold text-center uppercase tracking-widest text-xs shadow-xl flex items-center justify-center gap-2 hover:bg-white/90"
-                >
-                  <Sparkles className="w-4 h-4 text-blue-600 fill-blue-600/20" />
-                  <span>Free Website Audit</span>
-                </button>
+                {onOpenCalendly ? (
+                  <button
+                    onClick={() => {
+                      setMobileMenuOpen(false);
+                      onOpenCalendly();
+                    }}
+                    className="w-full py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-white font-bold text-center uppercase tracking-widest text-xs shadow-xl flex items-center justify-center gap-2 border border-emerald-300/30"
+                  >
+                    <Calendar className="w-4 h-4" />
+                    <span>Book a 1-on-1 Call</span>
+                  </button>
+                ) : (
+                  <a
+                    href="https://calendly.com/ayomidesunday"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="w-full py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-white font-bold text-center uppercase tracking-widest text-xs shadow-xl flex items-center justify-center gap-2 border border-emerald-300/30"
+                  >
+                    <Calendar className="w-4 h-4" />
+                    <span>Book a 1-on-1 Call</span>
+                  </a>
+                )}
               </div>
             </div>
           </motion.div>

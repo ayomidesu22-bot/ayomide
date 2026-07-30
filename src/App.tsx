@@ -14,6 +14,7 @@ import { Statistics } from './components/Statistics';
 import { FAQ } from './components/FAQ';
 import { ContactSection } from './components/ContactSection';
 import { RedesignAuditModal } from './components/RedesignAuditModal';
+import { CalendlyModal } from './components/CalendlyModal';
 import { WhatsAppChatbot } from './components/WhatsAppChatbot';
 import { Footer } from './components/Footer';
 import { Service } from './types';
@@ -23,6 +24,7 @@ export default function App() {
   const [isLoading, setIsLoading] = useState(true);
   const [cursorEnabled, setCursorEnabled] = useState(true);
   const [auditModalOpen, setAuditModalOpen] = useState(false);
+  const [calendlyModalOpen, setCalendlyModalOpen] = useState(false);
   const [selectedBudget, setSelectedBudget] = useState<string>('');
   const [selectedProjectType, setSelectedProjectType] = useState<string>('');
   const [viewMode, setViewMode] = useState<'standalone' | 'all'>('standalone');
@@ -105,6 +107,7 @@ export default function App() {
             activePage={activePage}
             onNavigate={handleNavigate}
             onOpenAuditModal={() => setAuditModalOpen(true)}
+            onOpenCalendly={() => setCalendlyModalOpen(true)}
           />
 
           <main id="main-content" className="pt-20">
@@ -147,7 +150,10 @@ export default function App() {
                   {/* Render Dedicated Page Component */}
                   {activePage === 'home' && (
                     <>
-                      <Hero onExploreWork={() => handleNavigate('projects')} />
+                      <Hero
+                        onExploreWork={() => handleNavigate('projects')}
+                        onOpenCalendly={() => setCalendlyModalOpen(true)}
+                      />
                       <div className="border-t border-white/10">
                         <Statistics />
                       </div>
@@ -202,6 +208,7 @@ export default function App() {
                     <ContactSection
                       preselectedBudget={selectedBudget}
                       preselectedProjectType={selectedProjectType}
+                      onOpenCalendly={() => setCalendlyModalOpen(true)}
                     />
                   )}
 
@@ -230,7 +237,10 @@ export default function App() {
             ) : (
               /* Continuous Single Page Scroll Architecture */
               <div className="space-y-0">
-                <Hero onExploreWork={() => handleNavigate('projects')} />
+                <Hero
+                  onExploreWork={() => handleNavigate('projects')}
+                  onOpenCalendly={() => setCalendlyModalOpen(true)}
+                />
                 <About />
                 <Services onSelectService={handleSelectServiceFromCard} />
                 <FeaturedProjects
@@ -246,22 +256,37 @@ export default function App() {
                 <ContactSection
                   preselectedBudget={selectedBudget}
                   preselectedProjectType={selectedProjectType}
+                  onOpenCalendly={() => setCalendlyModalOpen(true)}
                 />
               </div>
             )}
           </main>
 
-          <Footer onNavigate={handleNavigate} />
+          <Footer
+            onNavigate={handleNavigate}
+            onOpenCalendly={() => setCalendlyModalOpen(true)}
+          />
 
           {/* Interactive Free UX Audit Modal */}
           <RedesignAuditModal
             isOpen={auditModalOpen}
             onClose={() => setAuditModalOpen(false)}
             onSelectBudgetAndGoal={handleSelectBudgetFromAudit}
+            onOpenCalendly={() => setCalendlyModalOpen(true)}
+          />
+
+          {/* Interactive In-App Calendly Booking Modal */}
+          <CalendlyModal
+            isOpen={calendlyModalOpen}
+            onClose={() => setCalendlyModalOpen(false)}
+            calendlyUrl="https://calendly.com/ayomidesunday"
           />
 
           {/* Floating WhatsApp Chatbot */}
-          <WhatsAppChatbot phoneNumber="2348106039398" />
+          <WhatsAppChatbot
+            phoneNumber="2348106039398"
+            onOpenCalendly={() => setCalendlyModalOpen(true)}
+          />
         </>
       )}
     </div>

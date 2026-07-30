@@ -1,25 +1,17 @@
 import React from 'react';
-import { ArrowUp } from 'lucide-react';
+import { ArrowUp, Calendar } from 'lucide-react';
 import { PageId } from './Navbar';
 import { PLATFORM_LINKS } from './PlatformIcons';
 
 interface FooterProps {
   onNavigate?: (page: PageId) => void;
+  onOpenCalendly?: () => void;
 }
 
-export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
+export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenCalendly }) => {
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
-
-  const navItems: { id: PageId; label: string }[] = [
-    { id: 'home', label: 'Home' },
-    { id: 'about', label: 'About' },
-    { id: 'services', label: 'Services' },
-    { id: 'projects', label: 'Projects & FAQ' },
-    { id: 'process', label: 'Process & Reviews' },
-    { id: 'contact', label: 'Contact' },
-  ];
 
   return (
     <footer className="relative bg-[#030303] text-white border-t border-white/10 pt-16 pb-12 overflow-hidden font-sans">
@@ -64,36 +56,41 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             </div>
           </div>
 
-          {/* Quick Nav Links */}
-          <nav className="flex flex-wrap items-center justify-center gap-6 text-xs uppercase tracking-widest font-mono text-neutral-400">
-            {navItems.map((item) => (
+          {/* Right Action Group */}
+          <div className="flex items-center gap-3">
+            {onOpenCalendly ? (
               <button
-                key={item.id}
-                onClick={() => {
-                  if (onNavigate) {
-                    onNavigate(item.id);
-                  } else {
-                    const el = document.getElementById(item.id);
-                    if (el) el.scrollIntoView({ behavior: 'smooth' });
-                  }
-                }}
-                className="hover:text-white transition-colors"
+                onClick={onOpenCalendly}
+                data-cursor="hover"
+                className="px-4 py-3 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-xs uppercase tracking-widest shadow-lg shadow-emerald-500/20 hover:scale-105 transition-all flex items-center gap-2 border border-emerald-300/30 cursor-pointer"
               >
-                {item.label}
+                <Calendar className="w-4 h-4" />
+                <span>Book a Call</span>
               </button>
-            ))}
-          </nav>
+            ) : (
+              <a
+                href="https://calendly.com/ayomidesunday"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="hover"
+                className="px-4 py-3 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 text-white font-bold text-xs uppercase tracking-widest shadow-lg shadow-emerald-500/20 hover:scale-105 transition-all flex items-center gap-2 border border-emerald-300/30"
+              >
+                <Calendar className="w-4 h-4" />
+                <span>Book a Call</span>
+              </a>
+            )}
 
-          {/* Back to Top */}
-          <button
-            onClick={scrollToTop}
-            data-cursor="hover"
-            className="p-3.5 rounded-2xl glass-card border border-white/15 text-neutral-300 hover:text-white hover:border-blue-400 transition-all flex items-center gap-2 text-xs font-mono"
-            title="Back to Top"
-          >
-            <span>Back To Top</span>
-            <ArrowUp className="w-4 h-4 text-blue-400" />
-          </button>
+            {/* Back to Top */}
+            <button
+              onClick={scrollToTop}
+              data-cursor="hover"
+              className="p-3.5 rounded-2xl glass-card border border-white/15 text-neutral-300 hover:text-white hover:border-blue-400 transition-all flex items-center gap-2 text-xs font-mono"
+              title="Back to Top"
+            >
+              <span>Back To Top</span>
+              <ArrowUp className="w-4 h-4 text-blue-400" />
+            </button>
+          </div>
         </div>
 
         {/* Bottom copyright & Status */}

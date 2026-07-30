@@ -19,7 +19,7 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [activeCaseStudyProject, setActiveCaseStudyProject] = useState<Project | null>(null);
 
-  const categories = ['All', 'Website Redesign', 'Website Design', 'Design System', 'UI/UX Design'];
+  const categories = ['All', 'Website Redesign', 'Website Design', 'Landing Page', 'Design System', 'UI/UX Design'];
 
   const filteredProjects = selectedCategory === 'All'
     ? FEATURED_PROJECTS
@@ -120,13 +120,6 @@ export const FeaturedProjects: React.FC<FeaturedProjectsProps> = ({
                   <div className="absolute top-4 left-4 z-10">
                     <span className="px-3.5 py-1.5 rounded-full glass-card border border-white/20 text-white text-[11px] font-bold uppercase tracking-widest shadow-xl">
                       {project.category}
-                    </span>
-                  </div>
-
-                  {/* Top Right Year Tag */}
-                  <div className="absolute top-4 right-4 z-10">
-                    <span className="px-3 py-1 rounded-full bg-neutral-950/80 border border-white/10 text-cyan-300 text-xs font-mono">
-                      {project.year}
                     </span>
                   </div>
 

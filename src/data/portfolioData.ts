@@ -3,11 +3,11 @@ import { Project, Service, ProcessStep, Testimonial, Skill, FAQItem, Statistic }
 export const FEATURED_PROJECTS: Project[] = [
   {
     id: 'fintech-nexus',
-    title: 'Nexus Wealth — Next-Gen AI Financial Operating System',
+    title: 'UI/UX Design',
     client: 'Nexus Global Technologies',
     category: 'UI/UX Design',
     year: '2025',
-    shortDescription: 'Complete product redesign and design system for a high-volume financial analytics dashboard, increasing user retention by 64%.',
+    shortDescription: 'Complete UI/UX design and interactive design system for a high-volume financial analytics platform, enhancing visual hierarchy and user workflow efficiency by 64%.',
     thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783943460/25332547_web_pages_presentation_mock_up_05fghjk_mcertd.png',
     heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783943460/25332547_web_pages_presentation_mock_up_05fghjk_mcertd.png',
     technologies: ['Figma', 'React', 'Design System', 'Data Viz', 'Tailwind CSS', 'Framer'],
@@ -18,8 +18,8 @@ export const FEATURED_PROJECTS: Project[] = [
       { label: 'System Adoption', value: '98%' }
     ],
     caseStudy: {
-      overview: 'Nexus Wealth was suffering from bloated legacy navigation, slow transaction flows, and severe user fatigue. We led an end-to-end UX overhaul and modular component architecture.',
-      challenge: 'Users reported taking up to 14 clicks to complete portfolio rebalancing operations. The interface lacked dark mode optimization and real-time visual hierarchy for rapid decision-making.',
+      overview: 'Nexus Wealth suffered from complex legacy workflows and high task friction. We executed a complete end-to-end UI/UX Design overhaul.',
+      challenge: 'Users reported taking up to 14 clicks to complete portfolio rebalancing operations. The interface lacked dark mode optimization and real-time visual hierarchy.',
       solution: 'Designed a unified dark-mode workspace with customizable widget layouts, keyboard shortcut navigation, micro-interactions for trade execution, and automated AI summary cards.',
       researchFindings: [
         '88% of institutional traders requested dark mode with low eye strain.',
@@ -45,11 +45,11 @@ export const FEATURED_PROJECTS: Project[] = [
   },
   {
     id: 'lumina-ecommerce',
-    title: 'Lumina Luxury — High-Fashion Spatial E-Commerce Redesign',
+    title: 'Website Redesign',
     client: 'Lumina Maison Paris',
     category: 'Website Redesign',
     year: '2025',
-    shortDescription: 'An immersive 3D web showcase and redesign for a luxury atelier brand, boosting online checkout value by 128%.',
+    shortDescription: 'High-impact website redesign transforming a luxury digital storefront into a sleek, immersive shopping experience that boosted online checkouts by 128%.',
     thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941525/hjbujjkvbhjd_vnhjb_n_jbddjbuiodb_8_ko_pdc_pcj_dkvqqt.png',
     heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941525/hjbujjkvbhjd_vnhjb_n_jbddjbuiodb_8_ko_pdc_pcj_dkvqqt.png',
     technologies: ['Figma', 'Webflow', 'Three.js', 'UI/UX', 'E-Commerce', 'GSAP'],
@@ -87,11 +87,11 @@ export const FEATURED_PROJECTS: Project[] = [
   },
   {
     id: 'aether-health',
-    title: 'Aether Health — Telemedicine & Biometric Mobile Experience',
+    title: 'Website Design',
     client: 'Aether Health Tech',
     category: 'Website Design',
     year: '2025',
-    shortDescription: 'Patient-centric mobile app and wearable sync interface designed for real-time biometric tracking and seamless doctor consultations.',
+    shortDescription: 'Custom luxury website design engineered with intuitive patient navigation, warm minimalist aesthetics, and real-time appointment booking funnels.',
     thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941393/25332541_website_showcase_mock_up_02rdyyu_s6jj1n.png',
     heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941393/25332541_website_showcase_mock_up_02rdyyu_s6jj1n.png',
     technologies: ['Figma', 'iOS Guidelines', 'Prototyping', 'Design System', 'User Testing'],
@@ -102,9 +102,9 @@ export const FEATURED_PROJECTS: Project[] = [
       { label: 'Consult Booking', value: '+210%' }
     ],
     caseStudy: {
-      overview: 'Aether Health connects patients with specialists in under 60 seconds. We designed the native iOS/Android design system and consultation workspace.',
-      challenge: 'Healthcare apps often feel clinical, cold, and intimidating. Elderly patients struggled with dense medical jargon and multi-step booking forms.',
-      solution: 'Humanized health metrics with warm visual cards, clear status micro-copy, biometric voice search, and a 2-tap video consultation launcher.',
+      overview: 'Aether Health needed a modern web presence connecting patients with specialists. We crafted a custom website design that instills trust and clarity.',
+      challenge: 'Healthcare web experiences often feel clinical, cold, and intimidating. Elderly patients struggled with dense medical jargon and multi-step forms.',
+      solution: 'Humanized health metrics with warm visual cards, clear status micro-copy, biometric search guidance, and a 2-tap video consultation launcher.',
       researchFindings: [
         'Large accessible touch targets and 18px+ base font size increased usability by 76% for seniors.',
         'Color-coded stress meters helped users take timely breaks.',
@@ -129,11 +129,11 @@ export const FEATURED_PROJECTS: Project[] = [
   },
   {
     id: 'synapse-ai',
-    title: 'Synapse Studio — AI Generative Workspace Platform',
+    title: 'UI/UX Design',
     client: 'Synapse AI Inc.',
     category: 'UI/UX Design',
     year: '2024',
-    shortDescription: 'SaaS creative platform combining prompt engineering, nodal canvas workflows, and real-time multiplayer design collaboration.',
+    shortDescription: 'SaaS product and UI/UX interface design connecting complex node-based creative tools with seamless user flows, contextual toolbars, and collaborative workspaces.',
     thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941645/25332547_web_pages_presentation_mock_up_05yudfufd_a2rfpu.png',
     heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941645/25332547_web_pages_presentation_mock_up_05yudfufd_a2rfpu.png',
     technologies: ['Figma', 'Node Canvas', 'Design Systems', 'Tailwind', 'React', 'Motion'],
@@ -144,7 +144,7 @@ export const FEATURED_PROJECTS: Project[] = [
       { label: 'NPS Score', value: '+72' }
     ],
     caseStudy: {
-      overview: 'Synapse Studio needed a canvas interface that didn’t overwhelm users with AI settings while providing power users deep node customization.',
+      overview: 'Synapse Studio needed an intuitive UI/UX design canvas that didn’t overwhelm creators with technical dials while offering deep nodal customization.',
       challenge: 'Balancing complex parameter dials (temperature, seed, guidance scale) with a clean creative flow.',
       solution: 'Created contextual floating toolbars, node connections with glass routing wires, and intelligent preset cards.',
       researchFindings: [
@@ -171,11 +171,11 @@ export const FEATURED_PROJECTS: Project[] = [
   },
   {
     id: 'pulse-design-system',
-    title: 'Pulse Horizon — Global Enterprise Multi-Brand Design System',
+    title: 'Design System',
     client: 'Horizon Media Group',
     category: 'Design System',
     year: '2024',
-    shortDescription: 'Scalable tokenized design system powering 14 global web portals, reducing frontend design debt and engineering handoff time by 55%.',
+    shortDescription: 'Scalable tokenized design system and component architecture powering multi-platform web portals, reducing design debt and developer handoff times by 55%.',
     thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941472/25332541_website_showcase_mock_up_021_gwcrjf.png',
     heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941472/25332541_website_showcase_mock_up_021_gwcrjf.png',
     technologies: ['Figma Tokens', 'Storybook', 'React', 'WCAG AA', 'Design Tokens'],
@@ -186,7 +186,7 @@ export const FEATURED_PROJECTS: Project[] = [
       { label: 'WCAG Compliance', value: '100%' }
     ],
     caseStudy: {
-      overview: 'Horizon Media operated 14 distinct publication websites with inconsistent components, leading to broken branding and accessibility violations.',
+      overview: 'Horizon Media operated 14 distinct publication websites with inconsistent components. We architected a unified enterprise Design System.',
       challenge: 'Lack of single source of truth across 40+ designers and 120+ engineers.',
       solution: 'Architected a multi-brand token system in Figma & code, complete with automated token synchronization, dark mode support, and interactive docs.',
       researchFindings: [
@@ -212,11 +212,11 @@ export const FEATURED_PROJECTS: Project[] = [
   },
   {
     id: 'aura-design-system',
-    title: 'Aura UI — Multi-Platform Enterprise Design System & Component Library',
+    title: 'Design System',
     client: 'Aura Tech Solutions',
     category: 'Design System',
     year: '2025',
-    shortDescription: 'Comprehensive component library and design system architecture featuring tokens, accessibility guidelines, and cross-platform UI sync.',
+    shortDescription: 'Comprehensive enterprise design system featuring accessible UI components, design token automation, dark/light theme tokens, and unified cross-platform guidelines.',
     thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941611/vy_vyiv_yiv_uv_fuyv_iuf_yvprfl.png',
     heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783941611/vy_vyiv_yiv_uv_fuyv_iuf_yvprfl.png',
     technologies: ['Figma Tokens', 'React', 'Storybook', 'Tailwind', 'Design Tokens'],
@@ -227,7 +227,7 @@ export const FEATURED_PROJECTS: Project[] = [
       { label: 'Accessibility', value: '100%' }
     ],
     caseStudy: {
-      overview: 'Aura Tech needed a unified design language to align 8 product lines across web and desktop platforms.',
+      overview: 'Aura Tech needed a unified design language to align 8 product lines across web and desktop platforms. We engineered a scalable Design System.',
       challenge: 'Fragmented UI elements and inconsistent interaction states slowing down release cycles.',
       solution: 'Created an accessible, token-driven component architecture with automated Figma-to-code syncing.',
       researchFindings: [
@@ -253,11 +253,11 @@ export const FEATURED_PROJECTS: Project[] = [
   },
   {
     id: 'velox-logistics',
-    title: 'Velox Fleet — Global Autonomous Freight Dispatch Redesign',
+    title: 'Website Redesign',
     client: 'Velox Autonomous Systems',
     category: 'Website Redesign',
     year: '2024',
-    shortDescription: 'High-converting marketing portal and customer portal redesign for a leading autonomous logistics provider.',
+    shortDescription: 'Strategic web platform redesign diagnosing user drop-offs and modernizing B2B brand presentation to deliver a 310% increase in enterprise demo requests.',
     thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783943507/25332541_website_showcase_mock_up_0268c_mpgz0n.png',
     heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1783943507/25332541_website_showcase_mock_up_0268c_mpgz0n.png',
     technologies: ['Figma', 'Webflow', 'Interactive Map', 'UX Copywriting', 'Redesign'],
@@ -268,7 +268,7 @@ export const FEATURED_PROJECTS: Project[] = [
       { label: 'Enterprise Deals', value: '+$18M' }
     ],
     caseStudy: {
-      overview: 'Velox needed a web platform that conveyed reliability, technological leadership, and instant value for enterprise fleet directors.',
+      overview: 'Velox needed a web platform that conveyed reliability, technological leadership, and instant value. We led a complete Website Redesign.',
       challenge: 'Legacy site was cluttered with heavy technical jargon and lacked interactive proof of freight coverage.',
       solution: 'Designed an interactive route calculator, live fleet tracking preview, high-impact dark aesthetics, and direct sales quote flows.',
       researchFindings: [
@@ -289,6 +289,375 @@ export const FEATURED_PROJECTS: Project[] = [
         quote: 'Our redesign by Ayomide gave us instant enterprise credibility. Prospects enter our calls already sold on our product quality.',
         author: 'Siddharth Rao',
         role: 'Head of Growth, Velox Systems'
+      }
+    }
+  },
+  {
+    id: 'website-design-apex',
+    title: 'Website Design',
+    client: 'Apex Architectural Studio',
+    category: 'Website Design',
+    year: '2025',
+    shortDescription: 'Custom luxury website design crafted with spatial grid layouts, interactive project portfolios, and responsive editorial typography.',
+    thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405612/vycdiwbhns_jyyzia.png',
+    heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405612/vycdiwbhns_jyyzia.png',
+    technologies: ['Figma', 'Webflow', 'Grid System', 'Typography', 'Motion'],
+    liveUrl: 'https://example.com/apex-design',
+    stats: [
+      { label: 'Portfolio Enquiries', value: '+190%' },
+      { label: 'Time Spent', value: '4m 12s' },
+      { label: 'Client Satisfaction', value: '4.9/5.0' }
+    ],
+    caseStudy: {
+      overview: 'Apex Studio requested a high-end, custom website design to showcase their global architectural portfolio with elegance and clarity.',
+      challenge: 'Previous web presence failed to convey scale and detail, resulting in lost high-ticket client inquiries.',
+      solution: 'Created an editorial grid layout featuring full-bleed visual showcases, smooth hover reveals, and an intuitive project filter.',
+      researchFindings: [
+        'Luxury clientele prefer minimal UI chrome and high-contrast photography.',
+        'Fast video and image previews significantly increase engagement time.'
+      ],
+      keyFeatures: [
+        'Full-screen spatial gallery with fluid thumbnail transitions.',
+        'Interactive architectural project filter by region and building type.',
+        'Direct consultation booking integration with instant quote request drawer.'
+      ],
+      results: [
+        { metric: '+190%', description: 'Increase in qualified client inquiries within 45 days of launch.' },
+        { metric: '4m 12s', description: 'Average user session duration on portfolio project pages.' },
+        { metric: '100%', description: 'Responsive design perfection across desktop, tablet, and mobile.' }
+      ],
+      testimonial: {
+        quote: 'Ayomide’s website design perfectly captures the luxury and precision of our architectural firm.',
+        author: 'Julian Thorne',
+        role: 'Managing Director, Apex Studio'
+      }
+    }
+  },
+  {
+    id: 'website-design-verve',
+    title: 'Website Design',
+    client: 'Verve Creative Agency',
+    category: 'Website Design',
+    year: '2025',
+    shortDescription: 'Modern agency website design featuring interactive showcase modules, fluid scroll transitions, and engaging client case study galleries.',
+    thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405355/27840315_032_nilvrv.png',
+    heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405355/27840315_032_nilvrv.png',
+    technologies: ['Figma', 'React', 'Tailwind', 'Motion', 'GSAP'],
+    liveUrl: 'https://example.com/verve-design',
+    stats: [
+      { label: 'Brand Recognition', value: '+240%' },
+      { label: 'Inbound Leads', value: '3.2x' },
+      { label: 'Bounce Rate', value: '-40%' }
+    ],
+    caseStudy: {
+      overview: 'Verve Agency needed a distinctive website design to showcase their digital capabilities to international enterprise clients.',
+      challenge: 'Standard agency templates looked generic and failed to highlight Verve’s unique design thinking process.',
+      solution: 'Architected a custom dark-mode web showcase with micro-animated cards, video case studies, and smooth section transitions.',
+      researchFindings: [
+        'Interactive project previews convert leads 2.5x faster than text summaries.',
+        'Dark luxury aesthetics build immediate creative authority.'
+      ],
+      keyFeatures: [
+        'Fluid interactive showcase cards with video hover states.',
+        'Custom client testimonial carousel with real metrics proof.',
+        'Streamlined 3-step project brief builder modal.'
+      ],
+      results: [
+        { metric: '3.2x', description: 'Growth in high-ticket inbound project inquiries.' },
+        { metric: '-40%', description: 'Reduction in homepage bounce rates within the first month.' },
+        { metric: '99%', description: 'Lighthouse accessibility and performance index score.' }
+      ],
+      testimonial: {
+        quote: 'Ayomide gave us a web presence that immediately sets us apart from every competitor.',
+        author: 'Clara Mercer',
+        role: 'Founder & CEO, Verve Digital'
+      }
+    }
+  },
+  {
+    id: 'website-redesign-nova',
+    title: 'Website Redesign',
+    client: 'Nova Enterprise Platform',
+    category: 'Website Redesign',
+    year: '2025',
+    shortDescription: 'Complete B2B platform website redesign streamlining product value propositions, eliminating conversion friction, and boosting trial signups by 165%.',
+    thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405266/25332547_web_pages_presentation_mock_up_05jui_adu6qt.png',
+    heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405266/25332547_web_pages_presentation_mock_up_05jui_adu6qt.png',
+    technologies: ['Figma', 'UX Audit', 'React', 'Tailwind', 'A/B Testing'],
+    liveUrl: 'https://example.com/nova-redesign',
+    stats: [
+      { label: 'Trial Signups', value: '+165%' },
+      { label: 'Drop-off Rate', value: '-52%' },
+      { label: 'Lighthouse Score', value: '98/100' }
+    ],
+    caseStudy: {
+      overview: 'Nova Cloud was losing visitors due to an outdated homepage layout with unclear CTAs. We executed a complete Website Redesign.',
+      challenge: 'High drop-off on pricing and product feature pages due to dense text and lack of visual proof.',
+      solution: 'Redesigned the entire site with clear visual hierarchy, interactive feature comparison tables, and frictionless trial sign-up flows.',
+      researchFindings: [
+        'Simplifying the navigation menu from 12 items to 5 core links increased user flow clarity.',
+        'Interactive product feature demos raised conversions by 84%.'
+      ],
+      keyFeatures: [
+        'Interactive B2B pricing plan comparison table with currency toggle.',
+        'High-contrast hero section with animated product preview mockup.',
+        'Direct 1-on-1 strategy call booking integration.'
+      ],
+      results: [
+        { metric: '+165%', description: 'Increase in free trial signups within 60 days of redesign launch.' },
+        { metric: '-52%', description: 'Decrease in drop-off rate across key marketing funnels.' },
+        { metric: '98/100', description: 'Lighthouse performance score achieved on all device sizes.' }
+      ],
+      testimonial: {
+        quote: 'The website redesign by Ayomide immediately doubled our inbound trial leads. Extraordinary execution.',
+        author: 'Liam Sterling',
+        role: 'VP of Marketing, Nova Cloud'
+      }
+    }
+  },
+  {
+    id: 'website-redesign-stellar',
+    title: 'Website Redesign',
+    client: 'Stellar Capital Group',
+    category: 'Website Redesign',
+    year: '2024',
+    shortDescription: 'High-impact corporate website redesign transforming legacy investor portals into a sleek, authoritative digital experience with dark luxury aesthetics.',
+    thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405277/25332541_website_showcase_mock_up_02_d1zms8.jpg',
+    heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405277/25332541_website_showcase_mock_up_02_d1zms8.jpg',
+    technologies: ['Figma', 'Webflow', 'Redesign Audit', 'UI/UX', 'SEO'],
+    liveUrl: 'https://example.com/stellar-redesign',
+    stats: [
+      { label: 'Investor Inquiries', value: '+210%' },
+      { label: 'Page Speed', value: '0.6s' },
+      { label: 'NPS Lift', value: '+68' }
+    ],
+    caseStudy: {
+      overview: 'Stellar Capital wanted their online web presence to accurately reflect their $500M+ portfolio management stature. We delivered a full Website Redesign.',
+      challenge: 'Outdated corporate website look failed to inspire trust among modern tech investors.',
+      solution: 'Overhauled visual styling with deep charcoal tones, subtle gold accents, crisp typography, and interactive portfolio performance metrics.',
+      researchFindings: [
+        'Institutional partners evaluate digital credibility within 5 seconds of loading.',
+        'Clear leadership and portfolio metrics build instant investor confidence.'
+      ],
+      keyFeatures: [
+        'Interactive portfolio fund breakdown with animated metric counters.',
+        'Executive team biography drawers with direct contact links.',
+        'Secure investor deck request modal with instant response.'
+      ],
+      results: [
+        { metric: '+210%', description: 'Increase in institutional investor meeting requests.' },
+        { metric: '0.6s', description: 'Optimized page load speed across all modern browsers.' },
+        { metric: '+68', description: 'Net Promoter Score increase among corporate partners.' }
+      ],
+      testimonial: {
+        quote: 'Ayomide transformed our public face into a world-class institutional platform. Truly remarkable work.',
+        author: 'Harrison Vance',
+        role: 'Senior Partner, Stellar Capital'
+      }
+    }
+  },
+  {
+    id: 'landing-page-pulse',
+    title: 'Landing Page',
+    client: 'Pulse Pay Fintech',
+    category: 'Landing Page',
+    year: '2025',
+    shortDescription: 'Conversion-focused SaaS landing page built with compelling hero hierarchy, interactive feature comparison cards, and high-converting CTA paths.',
+    thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405558/27840315_03fdhjm_kv4ire.png',
+    heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405558/27840315_03fdhjm_kv4ire.png',
+    technologies: ['Figma', 'Framer', 'Landing Page UX', 'Tailwind', 'Conversion Optimization'],
+    liveUrl: 'https://example.com/pulse-landing',
+    stats: [
+      { label: 'Conversion Rate', value: '14.8%' },
+      { label: 'App Installs', value: '50K+' },
+      { label: 'CPA Reduction', value: '-38%' }
+    ],
+    caseStudy: {
+      overview: 'Pulse Pay needed a high-converting landing page to launch their mobile payment app during a major marketing campaign.',
+      challenge: 'Paid traffic ad campaigns suffered high bounce rates due to generic landing page messaging.',
+      solution: 'Designed a dynamic, mobile-optimized landing page with instant app store badges, social proof highlights, and an interactive fee calculator.',
+      researchFindings: [
+        'Clear visual proof of zero hidden fees increased signup completion by 65%.',
+        'Mobile-first single-column CTA flow outperformed multi-step forms.'
+      ],
+      keyFeatures: [
+        'Interactive fee comparison slider comparing traditional banks vs Pulse Pay.',
+        'Animated customer testimonial carousel with verified app badges.',
+        '1-Tap SMS download link sender for mobile app installation.'
+      ],
+      results: [
+        { metric: '14.8%', description: 'Highest conversion rate recorded across all paid campaign landing pages.' },
+        { metric: '50,000+', description: 'App downloads driven in the first 30 days post-launch.' },
+        { metric: '-38%', description: 'Reduction in customer acquisition cost (CPA).' }
+      ],
+      testimonial: {
+        quote: 'Ayomide created the highest-converting landing page we have ever run. The design quality is superb.',
+        author: 'Maya Lin',
+        role: 'Growth Marketing Lead, Pulse Pay'
+      }
+    }
+  },
+  {
+    id: 'landing-page-zenith',
+    title: 'Landing Page',
+    client: 'Zenith AI Assistant',
+    category: 'Landing Page',
+    year: '2025',
+    shortDescription: 'Product launch landing page designed for rapid user acquisition, featuring live ROI calculators, dynamic customer proof, and instant onboarding.',
+    thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405472/25332543_website_showcase_mock_up_04_2_2_m9djzs.png',
+    heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785405472/25332543_website_showcase_mock_up_04_2_2_m9djzs.png',
+    technologies: ['Figma', 'React', 'Motion', 'Tailwind', 'CRO'],
+    liveUrl: 'https://example.com/zenith-landing',
+    stats: [
+      { label: 'Signups Goal', value: '280%' },
+      { label: 'Viral Sharing', value: '4.2k' },
+      { label: 'Avg Time on Page', value: '3m 45s' }
+    ],
+    caseStudy: {
+      overview: 'Zenith AI required a memorable landing page design for their product waitlist launch.',
+      challenge: 'Explaining AI product capability without confusing non-technical decision makers.',
+      solution: 'Structured an engaging landing page with interactive prompt demo cards, video explainer snippets, and a live waitlist counter.',
+      researchFindings: [
+        'Live interactive product demos boost landing page signup rate by over 90%.',
+        'Social proof badges build immediate credibility for AI tools.'
+      ],
+      keyFeatures: [
+        'Interactive AI prompt trial widget right in the landing page hero.',
+        'Real-time waitlist position counter with referral link generator.',
+        'Sleek dark glassmorphic layout optimized for all screen resolutions.'
+      ],
+      results: [
+        { metric: '280%', description: 'Exceeded initial waitlist signup targets before product launch.' },
+        { metric: '4,200+', description: 'Viral social shares generated directly from the landing page.' },
+        { metric: '3m 45s', description: 'Average time spent exploring product feature demos on page.' }
+      ],
+      testimonial: {
+        quote: 'Ayomide’s landing page design was pivotal in generating early buzz for our AI platform.',
+        author: 'Alexander Frost',
+        role: 'Founder, Zenith AI'
+      }
+    }
+  },
+  {
+    id: 'ui-ux-design-orion',
+    title: 'UI/UX Design',
+    client: 'Orion Operational Suite',
+    category: 'UI/UX Design',
+    year: '2025',
+    shortDescription: 'Intuitive UI/UX design architecture for high-density analytics, delivering custom dashboard widgets, keyboard shortcuts, and dark-mode data visualization.',
+    thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785406859/25332547_web_pages_presentation_mock_up_05rtcyhv_uijzrr.png',
+    heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785406859/25332547_web_pages_presentation_mock_up_05rtcyhv_uijzrr.png',
+    technologies: ['Figma', 'UI/UX Design', 'Design Systems', 'Data Viz', 'Tailwind'],
+    liveUrl: 'https://example.com/orion-uiux',
+    stats: [
+      { label: 'Workflow Speed', value: '2.5x' },
+      { label: 'Error Rate', value: '-65%' },
+      { label: 'User Adoption', value: '96%' }
+    ],
+    caseStudy: {
+      overview: 'Orion needed an expert UI/UX Design overhaul for their operations dashboard to reduce cognitive overload for daily analysts.',
+      challenge: 'Dense spreadsheets and cluttered menus caused frequent data entry errors and slow processing times.',
+      solution: 'Created a sleek dark UI/UX system with customizable widget drag-and-drop layouts, contextual sidebars, and high-visibility status tags.',
+      researchFindings: [
+        'Customizable dashboards improve daily analyst productivity by 50%.',
+        'High-contrast dark themes reduce visual eye fatigue during long monitoring shifts.'
+      ],
+      keyFeatures: [
+        'Modular drag-and-drop dashboard widget system.',
+        'Keyboard-driven search command palette (⌘K) for rapid navigation.',
+        'Real-time operational alerts with visual status indicators.'
+      ],
+      results: [
+        { metric: '2.5x', description: 'Increase in operational workflow execution speed.' },
+        { metric: '-65%', description: 'Reduction in data entry and reporting error rates.' },
+        { metric: '96%', description: 'User adoption rate across enterprise team members.' }
+      ],
+      testimonial: {
+        quote: 'Ayomide’s UI/UX design transformed our complex data environment into a joy to use.',
+        author: 'Nadia Petrov',
+        role: 'Head of Operations, Orion Tech'
+      }
+    }
+  },
+  {
+    id: 'ui-ux-design-hyperion',
+    title: 'UI/UX Design',
+    client: 'Hyperion Mobile Platform',
+    category: 'UI/UX Design',
+    year: '2024',
+    shortDescription: 'User-centered mobile and web UI/UX design featuring frictionless micro-interactions, accessible component tokens, and optimized multi-step workflows.',
+    thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785406650/25332541_website_showcase_mock_up_02tcg_kubhvo.png',
+    heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785406650/25332541_website_showcase_mock_up_02tcg_kubhvo.png',
+    technologies: ['Figma', 'Prototyping', 'User Research', 'UI/UX', 'Mobile Design'],
+    liveUrl: 'https://example.com/hyperion-uiux',
+    stats: [
+      { label: 'App Rating', value: '4.9/5' },
+      { label: 'User Retention', value: '+78%' },
+      { label: 'Task Speed', value: '3.1x' }
+    ],
+    caseStudy: {
+      overview: 'Hyperion required an end-to-end UI/UX Design solution for their cross-platform mobile app and companion web portal.',
+      challenge: 'Inconsistent navigation patterns between iOS and Web were confusing active subscribers.',
+      solution: 'Designed a unified UI/UX component library with haptic feedback specs, smooth gesture navigation, and clear onboarding flows.',
+      researchFindings: [
+        'Consistent design token usage across mobile and web increased retention by 78%.',
+        'Micro-animations during loading states reduced user perceived wait times.'
+      ],
+      keyFeatures: [
+        'Unified cross-platform UI/UX design system in Figma.',
+        'Interactive prototype with full micro-interaction motion specs.',
+        'Accessible color palettes and WCAG 2.1 AA compliant typography.'
+      ],
+      results: [
+        { metric: '4.9/5', description: 'User rating score maintained across mobile app stores.' },
+        { metric: '+78%', description: 'Increase in 90-day active user retention.' },
+        { metric: '3.1x', description: 'Faster completion speed for primary user tasks.' }
+      ],
+      testimonial: {
+        quote: 'Ayomide’s masterclass in UI/UX design delivered an app that our users genuinely love using every day.',
+        author: 'Evelyn Reed',
+        role: 'Product Owner, Hyperion'
+      }
+    }
+  },
+  {
+    id: 'website-design-solaria',
+    title: 'Website Design',
+    client: 'Solaria Renewable Energy',
+    category: 'Website Design',
+    year: '2025',
+    shortDescription: 'Custom high-impact website design engineered with clean grid structures, interactive energy ROI calculators, and responsive visual showcases.',
+    thumbnail: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785407712/25332541_website_showcase_mock_up_02iop_hq7xhq.png',
+    heroImage: 'https://res.cloudinary.com/qlpaofpk/image/upload/v1785407712/25332541_website_showcase_mock_up_02iop_hq7xhq.png',
+    technologies: ['Figma', 'Webflow', 'Grid Layout', 'UI/UX', 'Tailwind'],
+    liveUrl: 'https://example.com/solaria-design',
+    stats: [
+      { label: 'Lead Inquiries', value: '+220%' },
+      { label: 'User Engagement', value: '4m 30s' },
+      { label: 'Conversion Lift', value: '+45%' }
+    ],
+    caseStudy: {
+      overview: 'Solaria Energy needed a modern, trustworthy website design to present their green technology solutions to commercial and residential buyers.',
+      challenge: 'Complex solar panel specifications and financing options were overwhelming potential buyers on their previous web platform.',
+      solution: 'Crafted a clean, high-contrast website design with interactive solar output calculators, clear visual breakdown cards, and seamless consultation booking.',
+      researchFindings: [
+        'Interactive financial savings estimators increased consultation booking rates by 82%.',
+        'Clean editorial typography paired with real project photos established instant market trust.'
+      ],
+      keyFeatures: [
+        'Interactive solar ROI savings calculator.',
+        'High-resolution commercial project portfolio showcase.',
+        '1-Click consultation booking integration.'
+      ],
+      results: [
+        { metric: '+220%', description: 'Increase in qualified commercial consultation requests.' },
+        { metric: '4m 30s', description: 'Average session duration exploring technical solutions.' },
+        { metric: '+45%', description: 'Conversion rate improvement across all landing sections.' }
+      ],
+      testimonial: {
+        quote: 'Ayomide delivered a website design that perfectly balances technical precision with engaging visual elegance.',
+        author: 'Marcus Vance',
+        role: 'VP of Commercial Strategy, Solaria'
       }
     }
   }

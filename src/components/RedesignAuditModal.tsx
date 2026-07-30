@@ -1,18 +1,20 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { X, Sparkles, CheckCircle, ArrowRight, Gauge, Shield, AlertTriangle, RefreshCw } from 'lucide-react';
+import { X, Sparkles, CheckCircle, ArrowRight, Gauge, Shield, AlertTriangle, RefreshCw, Calendar, ExternalLink } from 'lucide-react';
 import confetti from 'canvas-confetti';
 
 interface RedesignAuditModalProps {
   isOpen: boolean;
   onClose: () => void;
   onSelectBudgetAndGoal?: (budget: string, projectType: string) => void;
+  onOpenCalendly?: () => void;
 }
 
 export const RedesignAuditModal: React.FC<RedesignAuditModalProps> = ({
   isOpen,
   onClose,
   onSelectBudgetAndGoal,
+  onOpenCalendly,
 }) => {
   const [url, setUrl] = useState('');
   const [goals, setGoals] = useState<string[]>(['Higher Conversion Rate', 'Modern Luxury Aesthetic']);
@@ -224,19 +226,39 @@ export const RedesignAuditModal: React.FC<RedesignAuditModalProps> = ({
                 >
                   ← Test Another URL
                 </button>
-                <a
-                  href="#contact"
-                  onClick={() => {
-                    onClose();
-                    if (onSelectBudgetAndGoal) {
-                      onSelectBudgetAndGoal(auditResult.suggestedBudgetRange, 'Website Redesign');
-                    }
-                  }}
-                  className="px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 shadow-lg shadow-cyan-500/30"
-                >
-                  <span>Book Free Redesign Strategy Call</span>
-                  <ArrowRight className="w-4 h-4" />
-                </a>
+                {onOpenCalendly ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onClose();
+                      if (onSelectBudgetAndGoal) {
+                        onSelectBudgetAndGoal(auditResult.suggestedBudgetRange, 'Website Redesign');
+                      }
+                      onOpenCalendly();
+                    }}
+                    className="px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-white font-bold text-xs uppercase tracking-wider flex items-center gap-2 shadow-lg shadow-emerald-500/30 hover:scale-105 transition-all cursor-pointer"
+                  >
+                    <Calendar className="w-4 h-4" />
+                    <span>Book Strategy Call on Calendly</span>
+                  </button>
+                ) : (
+                  <a
+                    href="https://calendly.com/ayomidesunday"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => {
+                      onClose();
+                      if (onSelectBudgetAndGoal) {
+                        onSelectBudgetAndGoal(auditResult.suggestedBudgetRange, 'Website Redesign');
+                      }
+                    }}
+                    className="px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 text-white font-bold text-xs uppercase tracking-wider flex items-center gap-2 shadow-lg shadow-emerald-500/30 hover:scale-105 transition-all"
+                  >
+                    <Calendar className="w-4 h-4" />
+                    <span>Book Strategy Call on Calendly</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                )}
               </div>
             </div>
           )}

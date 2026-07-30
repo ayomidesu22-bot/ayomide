@@ -115,16 +115,9 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
                   <div className="w-14 h-14 rounded-2xl glass-card border border-white/15 flex items-center justify-center group-hover:scale-110 group-hover:border-cyan-400/50 transition-all duration-300 shadow-xl shadow-cyan-500/10">
                     {getIcon(service.iconName)}
                   </div>
-                  <div className="flex items-center gap-2">
-                    {service.startingPrice && (
-                      <span className="px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-[11px] font-mono font-bold">
-                        From {service.startingPrice}
-                      </span>
-                    )}
-                    <span className="text-xs font-mono text-neutral-500 uppercase tracking-widest">
-                      0{index + 1}
-                    </span>
-                  </div>
+                  <span className="text-xs font-mono text-neutral-500 uppercase tracking-widest">
+                    0{index + 1}
+                  </span>
                 </div>
 
                 {/* Title & Tagline */}
@@ -189,16 +182,9 @@ export const Services: React.FC<ServicesProps> = ({ onSelectService }) => {
                   {getIcon(activeModalService.iconName)}
                 </div>
                 <div>
-                  <div className="flex items-center gap-2">
-                    <h3 className="font-display text-2xl sm:text-3xl font-bold text-white">
-                      {activeModalService.title}
-                    </h3>
-                    {activeModalService.startingPrice && (
-                      <span className="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-mono font-bold">
-                        From {activeModalService.startingPrice}
-                      </span>
-                    )}
-                  </div>
+                  <h3 className="font-display text-2xl sm:text-3xl font-bold text-white">
+                    {activeModalService.title}
+                  </h3>
                   <p className="text-xs font-semibold text-cyan-400 uppercase tracking-widest mt-1">
                     {activeModalService.tagline}
                   </p>
